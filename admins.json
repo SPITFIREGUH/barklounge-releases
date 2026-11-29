@@ -1,0 +1,14 @@
+{
+  "admins": [
+    {
+      "pub": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "ZySpV0Kk_sQXTQtk09Gdv-74Nipvbj5zjXQ6nH4Ve9I",
+        "y": "uluUAVOtoCnpu5TNItrNGTsc32OFpVrPqWc1rnx-kf8"
+      },
+      "label": "CASA",
+      "added": 1795977950796
+    }
+  ]
+}
